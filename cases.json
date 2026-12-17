@@ -1,0 +1,26 @@
+{
+  "scenes": [
+    ["The Silent Meridian", "the east dome", "director Rohan Kale", "The telescope stopped tracking mid-exposure. A technician found the director dead beneath the open shutter."],
+    ["A Signal in the Snow", "the relay room", "engineer Pia Sethi", "A distress call cut through the static. When the night crew reached the transmitter, the engineer was already dead."],
+    ["The Last Glass Plate", "the plate archive", "curator Dev Batra", "A glass negative shattered during the inventory. The curator was found dead between the plate racks."],
+    ["The Broken Minute", "the clock vault", "timekeeper Uma Sen", "The station clocks slipped out of sync. A mechanic entered the vault and discovered the timekeeper's body."]
+  ],
+  "people": [
+    ["Mira Shah", "Astronomer", "precise", "mapping a binary star", "the viewing deck"],
+    ["Kabir Das", "Photographer", "uneasy", "developing a long exposure", "the darkroom"],
+    ["Tara Roy", "Archivist", "guarded", "cataloguing field notes", "the reading room"]
+  ],
+  "conflicts": [
+    ["a forged signature", "I signed a transfer slip without permission. The original turned up yesterday."],
+    ["a stolen research grant", "I redirected part of a grant to my own work. An audit was due tomorrow."],
+    ["a disputed discovery", "We both claimed the same discovery. Only one name could go on the paper."],
+    ["a missing lens", "I sold a lens from the reserve collection. The inventory would have exposed me."],
+    ["an unpublished complaint", "A formal complaint about my conduct was ready to go to the board."],
+    ["a leaked photograph", "I sent a restricted photograph to a journal. My contract forbids that."]
+  ],
+  "speech": {
+    "precise": ["Let me be precise about that.", "Let me be clear about the sequence.", "I can be precise about the sequence.", "I can be clear about that.", "I want to be precise about that.", "I want to be clear about the sequence.", "I remember that quite clearly.", "I remember that very well."],
+    "uneasy": ["Give me a moment to think.", "Give me a second to breathe.", "I need a moment to breathe.", "I need a second to think.", "Please give me a moment to breathe.", "Please give me a second to think.", "I'm trying to remember.", "I'm trying to stay calm."],
+    "guarded": ["I'll say this once.", "I'll say this much.", "I will tell you this much.", "I will tell you this once.", "I'm only going to say this once.", "I'm only going to say this much.", "Keep this on the record.", "Put this on the record."]
+  }
+}
